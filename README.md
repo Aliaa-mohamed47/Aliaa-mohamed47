@@ -1,101 +1,52 @@
-# 👋 Hi, I'm Aliaa Mohamed
+# Hi, I'm Aliaa Mohamed
 
-**Computer Science & AI Student | Front-End Developer | ML Enthusiast**
+**AI & Machine Learning Engineer | NLP, Document AI & Computer Vision | End-to-End ML Systems**
 
-I'm a CS & AI student at Helwan University with a passion for building modern, user-friendly web applications and exploring AI-powered solutions. I specialize in front-end development and enjoy transforming creative ideas into intuitive digital experiences.
-
----
-
-## 💫 About Me
-
-- 🎓 **Computer Science & AI Student** at Helwan University with strong foundations in data structures, algorithms, and OOP
-- 💻 **Front-End Developer** specializing in React.js, Tailwind CSS, and modern JavaScript
-- 🤖 Passionate about **Artificial Intelligence & Machine Learning** — building intelligent models and data-driven solutions
-- 🌱 Explored **back-end development** with PHP to understand full-stack workflows
-- ✨ **Vision:** Creating accessible, impactful, and user-centered web applications
+I am a senior Computer Science and Artificial Intelligence student at **Capital University (formerly Helwan University)**, specializing in **Natural Language Processing (NLP)** and **Computer Vision**, backed by a solid foundation in front-end development. I focus on taking machine learning models beyond experimental notebooks—designing, optimizing, and deploying production-ready AI pipelines and interactive web applications on the cloud.
 
 ---
 
-## 🛠️ Technical Skills
+## About Me
 
-### Front-End Development (Primary Focus)
-- **Core:** HTML5, CSS3, JavaScript (ES6+)
-- **Frameworks & Libraries:** React.js
-- **Styling:** Tailwind CSS, Bootstrap
-- **Design:** Responsive Web Design, UI/UX principles
-
-### Machine Learning & AI
-- **Languages:** Python
-- **Algorithms:** K-Means Clustering, Logistic Regression, KNN, Linear Regression
-- **Tools:** Jupyter Notebooks, Streamlit
-- **Concepts:** Supervised & Unsupervised Learning, Data Analysis
-
-### Programming & Tools
-- **Languages:** Java (Parallel Programming, GUI Development)
-- **Version Control:** Git, GitHub
-- **Backend (Exploratory):** PHP, MySQL
-- **Core CS:** Data Structures, Algorithms, Object-Oriented Programming
+- **AI & Machine Learning Engineer:** Focused on NLP, Document Intelligence, and Computer Vision using PyTorch, Hugging Face Transformers, and YOLOv11.
+- **End-to-End ML Systems:** Experienced across the full ML lifecycle—data preprocessing, model training, experiment tracking (**MLflow**), REST/WebSocket APIs (**FastAPI**), containerization (**Docker**), and cloud deployment (**Microsoft Azure & AWS**).
+- **Full-Stack AI Advantage:** Leveraging prior experience in **React.js, Tailwind CSS, and JavaScript** to build responsive dashboards and interactive live demos for AI solutions.
+- **Background:** Senior CS & AI student at Capital University (Class of 2027) and graduate of the Digital Egypt Pioneers Initiative (DEPI — Microsoft Machine Learning Engineer track).
+- **Availability:** Open to AI/ML Engineer, NLP Engineer, and AI Solutions internships or freelance projects.
 
 ---
 
-## 🌟 Featured Projects
+## Technical Skills
 
-### Front-End Development
-
-| Project | Technologies | Description | Link |
-|---------|-------------|-------------|------|
-| **Portfolio Website** | HTML, CSS, JavaScript | Personal portfolio showcasing projects and skills | [Live Demo](https://aliaa-mohamed47.github.io/portfolio/) |
-| **Hospital Website** | HTML, CSS, JavaScript | Responsive, user-friendly hospital landing page | [GitHub](https://github.com/Aliaa-mohamed47/hospital) |
-| **Restaurant Website** | HTML, CSS, JavaScript | Interactive restaurant website with modern UI | [GitHub](https://github.com/Aliaa-mohamed47/restaurant) |
-| **Furniture E-Commerce** | HTML, CSS, JavaScript | E-commerce furniture store front-end | [GitHub](https://github.com/Aliaa-mohamed47/Furniture) |
-| **E-Commerce Platform** | HTML, CSS, JavaScript | Shopping website with responsive design | [GitHub](https://github.com/Aliaa-mohamed47/E-commerce) |
-
-### Machine Learning & AI
-
-| Project | Technologies | Description | Link |
-|---------|-------------|-------------|------|
-| **ML Models Collection** | Python, Scikit-learn, Streamlit | Implementation of K-Means, Logistic Regression, KNN, and Linear Regression with interactive Streamlit apps | [GitHub](https://github.com/Aliaa-mohamed47/ML-Project) |
-| **KMeans Parallel Clustering** | Java, Multithreading | Sequential and parallel K-Means clustering with GUI visualization | [GitHub](https://github.com/Aliaa-mohamed47/KMeans-Parallel-Java) |
-
-### Full-Stack Exploration
-
-| Project | Technologies | Description | Link |
-|---------|-------------|-------------|------|
-| **Alumni Management System** | PHP, MySQL | Backend system for managing alumni data and connections | [GitHub](https://github.com/Aliaa-mohamed47/Alumni-System) |
+- **Deep Learning & AI:** PyTorch, TensorFlow/Keras, Hugging Face Transformers, LayoutLM, YOLOv11, DeepFace, Scikit-Learn
+- **NLP & Document AI:** Text Preprocessing & Auditing, Sequence Modeling (BiLSTM, GloVe), OCR (Tesseract), Layout-Aware Document Extraction
+- **Computer Vision:** Object Detection & Multi-Object Tracking, Image Enhancement (CLAHE, Spatial/Frequency Filtering), Feature Extraction (HOG, FaceNet512)
+- **MLOps, Backend & Cloud:** FastAPI, WebSockets, MLflow, Docker, Microsoft Azure (Container Apps), AWS S3, Git & GitHub Actions
+- **Data Science & Optimization:** Python, Pandas, NumPy, SQL, Genetic Algorithms (GA), Particle Swarm Optimization (PSO), Streamlit
+- **Frontend & Visualization:** React.js, JavaScript (ES6+), Tailwind CSS, HTML5, CSS3, Leaflet.js
 
 ---
 
-## 💻 Tech Stack
+## Featured Projects
 
-**Front-End:** HTML5 • CSS3 • JavaScript • React.js • Tailwind CSS • Bootstrap
-
-**Programming:** Python • Java • PHP
-
-**Tools & Technologies:** Git • GitHub • MySQL • Jupyter Notebooks • Streamlit
-
-**Core Concepts:** Data Structures • Algorithms • OOP • Machine Learning • Responsive Design
-
----
-
-## 🌐 Let's Connect
-
-- 💼 **LinkedIn:** [linkedin.com/in/aliaa-mohamed-abdo](https://www.linkedin.com/in/aliaa-mohamed-abdo)
-- 🌍 **Portfolio:** [aliaa-mohamed47.github.io/portfolio](https://aliaa-mohamed47.github.io/portfolio/)
-- 💻 **GitHub:** [github.com/Aliaa-mohamed47](https://github.com/Aliaa-mohamed47)
-- 📧 **Email:** aliaamohamed472005@gmail.com
+| Project | Domain & Stack | Highlights & Impact | Links |
+| :--- | :--- | :--- | :--- |
+| **RoadGuard AI** | **Computer Vision & MLOps**<br>`YOLOv11` `MLflow` `FastAPI` `WebSockets` `Docker` `Azure` | End-to-end road hazard detection and GPS inspection platform utilizing a dual-model YOLOv11 routing architecture (**88.0% mAP@50** on potholes), custom velocity-predicted multi-object tracking, and real-time EGP repair cost estimation. | [GitHub](https://github.com/Aliaa-mohamed47/Road-Damage-Detection-System) • [Live Demo](https://mohameddokun.github.io/Road_Damage_Detector/) |
+| **Invoice Document Intelligence** | **NLP & Document AI**<br>`LayoutLM` `PyTorch` `Tesseract OCR` `FastAPI` `Docker` `AWS S3` | Hybrid document processing pipeline combining OCR and layout-aware deep learning (`LayoutLM`) to extract structured fields (company, date, total, address) with confidence scores from PDF and image invoices. | [GitHub](https://github.com/Aliaa-mohamed47/invoice-document-intelligence) • [Live Demo](https://aliaa-mohamed47.github.io/invoice-document-intelligence/) |
+| **Face Recognition Attendance** | **Computer Vision & ML**<br>`FaceNet512` `DeepFace` `OpenCV` `SVM` `CLAHE` | Modular automated attendance pipeline integrating Haar Cascade face detection, CLAHE enhancement, 512-D embeddings, and an RBF-kernel SVM classifier achieving **98.50% 5-Fold CV accuracy**. | [GitHub](https://github.com/Aliaa-mohamed47/face-recognition-attendance) • [Live Demo](https://aliaa-mohamed47.github.io/face-recognition-attendance/) |
+| **GA-Based Feature Selection (TB)** | **Bio-Inspired Optimization**<br>`Genetic Algorithms` `BPSO` `OpenCV` `KNN` `Streamlit` | Multi-objective evolutionary optimization framework comparing Genetic Algorithms and Binary PSO to select optimal HOG and color features on Tuberculosis chest X-rays, reducing dimensionality by **~73%** at **93.57% accuracy**. | [GitHub](https://github.com/Aliaa-mohamed47/GA-Based-Feature-Selection-for-TB-Classification) |
+| **Face Mask Detection API** | **Computer Vision & Deployment**<br>`PyTorch` `MobileNetV2` `OpenCV` `FastAPI` `Docker` | Real-time mask compliance system trained on 12,000 images, applying OpenCV Haar Cascade face cropping prior to MobileNetV2 inference for reliable detection on full-body photos, containerized via Docker. | [GitHub](https://github.com/Aliaa-mohamed47/face-mask-detection) |
+| **Customer Segmentation Dashboard** | **Unsupervised ML & Analytics**<br>`Scikit-Learn` `K-Means` `Streamlit` `Plotly` | Interactive customer segmentation web application clustering retail consumer profiles into 5 actionable behavioral segments (**0.55 Silhouette Score**) with live prediction support. | [GitHub](https://github.com/Aliaa-mohamed47/UserSegmentation-ML) • [Live Demo](https://usersegmentation-ml-kungvvcnlpukae7eaz59uq.streamlit.app/) |
 
 ---
 
-## 🚀 What I'm Currently Working On
+## Connect
 
-- Building modern web applications with React.js and Tailwind CSS
-- Exploring advanced machine learning algorithms and AI applications
-- Improving my problem-solving skills through competitive programming
-
----
-
-**✨ Open to internship opportunities and collaborative projects!**
+- **Portfolio:** [aliaa-mohamed47.github.io/ai-portfolio](https://aliaa-mohamed47.github.io/ai-portfolio/)
+- **LinkedIn:** [linkedin.com/in/aliaa-mohamed-abdo](https://www.linkedin.com/in/aliaa-mohamed-abdo)
+- **GitHub:** [github.com/Aliaa-mohamed47](https://github.com/Aliaa-mohamed47)
+- **Email:** [aliaamohamed472005@gmail.com](mailto:aliaamohamed472005@gmail.com)
 
 ---
 
-> *"Creating accessible, impactful, and user-centered web applications is not just what I do — it's what drives me."*
+> *"Bridging the gap between machine learning research and production-ready, user-centric AI applications."*
